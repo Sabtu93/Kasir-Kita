@@ -1097,8 +1097,9 @@ class _LoginPageState extends State<LoginPage> {
         });
       }
     } catch (error) {
-      if (mounted)
+      if (mounted) {
         setState(() => _error = 'Logo toko tidak dapat dipilih: $error');
+      }
     }
   }
 
@@ -3049,8 +3050,9 @@ class _AddProductDialogState extends State<AddProductDialog> {
         });
       }
     } catch (error) {
-      if (mounted)
+      if (mounted) {
         setState(() => _imageError = 'Foto tidak dapat dipilih: $error');
+      }
     }
   }
 

@@ -1,6 +1,6 @@
 import 'package:excel/excel.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:flutter_application_1/main.dart';
+import 'package:kasir_kita/main.dart';
 
 void main() {
   test('daily Excel report summarizes sales and profit from HPP', () {
