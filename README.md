@@ -17,3 +17,5 @@ flutter run
 - Foto toko dan produk dipilih dari galeri perangkat; ukuran gambar dibatasi maksimal 512 KB.
 - Akun serta katalog produk disimpan secara lokal di perangkat. Akun hanya bisa digunakan di HP yang sama; aplikasi belum tersambung ke server atau menyinkronkan data antarperangkat.
 - Kata sandi disimpan sebagai hash, bukan teks biasa. Meski begitu, login lokal ini belum menggantikan sistem autentikasi server untuk penggunaan produksi.
+
+Copyright by Muhammad Rifqi Fauzan 24552011379
